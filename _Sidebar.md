@@ -1,7 +1,7 @@
 [**HOME**](../../SkycoinProject/wiki) » [**SKYCOIN**](./)
 
 ***
-**Skycoin - The Coin**
+**Skycoin**
 ***
 **Wallets**\
 Mobile\
