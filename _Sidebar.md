@@ -1,4 +1,4 @@
-[**HOME**](../../SkycoinProject/wiki) » [**SKYCOIN**](./)
+[**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » [**SKYCOIN**](./)
 
 ***
 **Skycoin**
