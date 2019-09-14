@@ -16,8 +16,9 @@ Desktop\
 ***
 [**Exchanges**](./exchanges)
 ***
-**APIs**\
+**Client APIs**\
 C\
-Python
+Python\
+JavaScript & mobile bindings
 ***
 [**Social Networks**](./#social-networks)
