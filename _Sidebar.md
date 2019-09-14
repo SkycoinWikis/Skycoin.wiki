@@ -3,6 +3,7 @@
 [**Changelog**](https://github.com/skycoin/skycoin/blob/develop/CHANGELOG.md)
 ***
 **Skycoin**\
+Cipher\
 [**Explorer**](https://explorer.skycoin.com/app/blocks/1)
 ***
 **CoinHours**\
