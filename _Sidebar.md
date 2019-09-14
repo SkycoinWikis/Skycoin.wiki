@@ -14,7 +14,7 @@ CoinHourBank
 ***
 [**Exchanges**](./exchanges)
 ***
-**APIs***\
+**APIs**\
 C\
 Python
 ***
