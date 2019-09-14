@@ -4,7 +4,7 @@
 ***
 **Skycoin**\
 Cipher\
-[**Explorer**](https://explorer.skycoin.com/app/blocks/1)
+[Explorer](./explorer)
 ***
 **CoinHours**\
 [CoinHours](./coinhours)\
