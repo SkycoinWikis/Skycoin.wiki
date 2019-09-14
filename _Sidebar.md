@@ -5,6 +5,7 @@
 ***
 **Wallets**\
 Mobile\
+Web\
 Desktop\
 [Hardware](./wallets-hardware)
 ***
