@@ -6,16 +6,6 @@
 > text about skycoin
 
 ## Table of Contents
-* Skycoin
-* Wallets
-  + Mobile
-  + Desktop
-  + Hardware
-* CoinHours
-  + CoinHours
-  + CoinHourBank
-* Exchanges
-* Social Networks
 
 <a id="social-networks"> <img  src="../../Images/blob/master/banners/social-networks.png?raw=true" alt="Social Networks"> </a>
 
