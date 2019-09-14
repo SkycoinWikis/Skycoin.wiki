@@ -22,6 +22,7 @@ Desktop\
 C\
 Python\
 JavaScript & mobile bindings
+
 *Explorer*\
 [Explorer API](https://explorer.skycoin.com/api.html)
 ***
