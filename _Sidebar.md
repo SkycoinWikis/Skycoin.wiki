@@ -14,8 +14,8 @@ CoinHourBank
 ***
 [**Exchanges**](./exchanges)
 ***
-**APIs***
-C
+**APIs***\
+C\
 Python
 ***
 [**Social Networks**](./#social-networks)
