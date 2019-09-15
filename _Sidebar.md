@@ -4,7 +4,7 @@
 ***
 **Skycoin**\
 Cipher\
-[Explorer](../../SkycoinExplorer)
+[Explorer](../../SkycoinExplorer/wiki)
 ***
 **CoinHours**\
 [CoinHours](./coinhours)\
