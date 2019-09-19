@@ -5,4 +5,4 @@
 
 If you want to store your coins on a mobile wallet you can download them from the specific app-store.
 
-<a href="https://play.google.com/store/apps/details?id=com.skycoin.wallet&hl=en_US"> <img src="../../Images/blob/master/headers/Google_Play_Store.png?raw=true></a>
+<a href="https://play.google.com/store/apps/details?id=com.skycoin.wallet&hl=en_US"> <img src="https://raw.githubusercontent.com/SkycoinWikis/Images/master/buttons/Google_Play_Store.png> </a>
