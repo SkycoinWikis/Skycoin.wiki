@@ -14,7 +14,7 @@ CoinHourBank
 **Wallets**\
 [Mobile](./wallets-mobile)\
 Web\
-Desktop\
+[Desktop](./wallets-desktop)\
 [Hardware](./wallets-hardware)
 ***
 [**Exchanges**](./exchanges)
