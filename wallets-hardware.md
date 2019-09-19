@@ -7,4 +7,4 @@ Soon you will be able to store your Skycoins on hardware wallets.
 
 ## Table of Contents
 * [Skycoin's Hardware Wallet](../../HardwareWallet/wiki)
-* [Ledger](#ledger)
+* Ledger (integration not complete, to follow click [here](https://github.com/orgs/skycoin/projects/9))
