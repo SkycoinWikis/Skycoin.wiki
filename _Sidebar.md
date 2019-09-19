@@ -12,7 +12,7 @@ Cipher\
 CoinHourBank
 ***
 **Wallets**\
-Mobile\
+[Mobile](./wallets-mobile)\
 Web\
 Desktop\
 [Hardware](./wallets-hardware)
