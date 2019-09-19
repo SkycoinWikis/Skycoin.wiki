@@ -5,4 +5,4 @@
 
 If you want to store your coins on your computer you can go with one of the desktop wallets.
 
-[Official Wallets Download Site](https://www.skycoin.com/downloads/)
+[Skycoin.com/downloads](https://www.skycoin.com/downloads/)
