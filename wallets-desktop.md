@@ -1,5 +1,5 @@
 ![Skycoin](../../Images/blob/master/headers/skycoin.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » [**SKYCOIN**](./) » **Desktop WALLETS**
+[**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » [**SKYCOIN**](./) » **DESKTOP WALLETS**
 
 # Desktop Wallets
 
