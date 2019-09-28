@@ -3,6 +3,8 @@
 
 # Exchanges
 
+> TODO update and make table with logos
+
 On the following Exchanges you are able to trade or buy Skycoin:
 
 * [BuySky](https://buysky.org)
