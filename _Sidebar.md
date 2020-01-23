@@ -1,4 +1,4 @@
-[**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » [**SKYCOIN**](./)
+[**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki/software) » [**SKYCOIN**](./)
 
 [**Changelog**](https://github.com/skycoin/skycoin/blob/develop/CHANGELOG.md)
 ***
