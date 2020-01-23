@@ -6,7 +6,7 @@
 > TODO update and make table with logos
 
 On the following Exchanges you are able to trade or buy Skycoin:
-
+<!---
 |Logo|Name|Information|
 |:--|:--|:--|
 |<img src="https://www.crypto-news.net/wp-content/uploads/2018/06/Skycoin-640x413.jpg" alt="skycoin.com" width="200" >|[www.skycoin.com - Fiat](https://skycoin.com/buy-fiat)||
@@ -19,3 +19,4 @@ On the following Exchanges you are able to trade or buy Skycoin:
 |<img src="https://electroneum.com/wp-content/uploads/Finexbox.png" alt="finexbox" width="200">|[www.finexbox.com](http://www.finexbox.com)||
 |<img src="https://pbs.twimg.com/profile_images/1011569717809590272/9xP987CL_400x400.jpg" alt="Lbank" width="200">|[www.lbank.io](http://www.lbank.io)||
 |<img src="https://avatars2.githubusercontent.com/u/40051180?s=400&v=4" alt="xbts.io" width="200">|[www.xbts.io](https://ex.xbts.io)||
+-->
