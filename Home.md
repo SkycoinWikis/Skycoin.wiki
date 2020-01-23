@@ -20,9 +20,6 @@ Some people have hyped the Skycoin Project as leading into "Bitcoin 3.0". The co
 * <=10 second transaction times
 * elimination of the need for mining to achieve blockchain consensus
 
-
-## Table of Contents
-
 <a id="social-networks"> <img  src="../../Images/blob/master/banners/social-networks.png?raw=true" alt="Social Networks"> </a>
 
 ### Telegram
