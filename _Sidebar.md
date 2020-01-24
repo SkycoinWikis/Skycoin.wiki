@@ -19,7 +19,8 @@ Web\
 [Desktop](./wallets-desktop)\
 [Hardware](./wallets-hardware)
 ***
-[**Exchanges**](./exchanges)
+[**Exchanges**](./exchanges)\
+[**CoinMarketCap**](https://coinmarketcap.com/currencies/skycoin/)
 ***
 **APIs**\
 *Client*\
