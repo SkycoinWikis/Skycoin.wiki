@@ -1,7 +1,10 @@
 ![Skycoin-Logo](../../Images/blob/master/Skycoin-Cloud-BB-Horizontal.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki/software) » [**SKYCOIN**](./)
 ***
-[**Github-Repository**](https://github.com/SkycoinProject/skycoin)
+[**Github-Repository**](https://github.com/SkycoinProject/skycoin)\
+[![Build Status develop][build-status-branch-develop]][build-status-url-develop]\
+[![GitHub release][github-release-image]][github-release-url]\
+[![last-release-date][release-date-image]][releases-url]
 ***
 [**Changelog**](https://github.com/skycoin/skycoin/blob/develop/CHANGELOG.md)
 ***
@@ -33,3 +36,11 @@ JavaScript & mobile bindings
 [Explorer API](https://explorer.skycoin.com/api.html)
 ***
 [**Social Networks**](./#social-networks)
+
+
+[build-status-branch-develop]: https://travis-ci.com/SkycoinProject/skycoin.svg?branch=develop
+[build-status-url-develop]: https://travis-ci.com/SkycoinProject/skycoin
+[github-release-image]: https://img.shields.io/github/release/SkycoinProject/skycoin.svg?style=flat-square
+[github-release-url]: https://github.com/SkycoinProject/skycoin/releases/latest
+[release-date-image]: https://img.shields.io/github/release-date/SkycoinProject/skycoin.svg?style=flat-square
+[releases-url]: https://github.com/SkycoinProject/skycoin/releases
