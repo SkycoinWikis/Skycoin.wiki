@@ -10,6 +10,7 @@
 ***
 **Skycoin**\
 Obelisk (Consensus)\
+CoinJoin\
 Cipher\
 [Explorer](../../SkycoinExplorer/wiki)
 ***
