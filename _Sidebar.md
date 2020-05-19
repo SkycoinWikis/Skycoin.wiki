@@ -9,7 +9,7 @@
 [**Changelog**](https://github.com/skycoin/skycoin/blob/develop/CHANGELOG.md)
 ***
 **Skycoin**\
-Obelisk (Consensus)\
+[Obelisk (Consensus)](./obelisk)\
 CoinJoin\
 Cipher\
 [Explorer](../../SkycoinExplorer/wiki)
