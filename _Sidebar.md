@@ -37,7 +37,8 @@ JavaScript & mobile bindings
 [Explorer API](https://explorer.skycoin.com/api.html)
 ***
 [**Social Networks**](./#social-networks)
-
+***
+![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/SkycoinWikis/Skycoin)
 
 [build-status-branch-develop]: https://travis-ci.com/SkycoinProject/skycoin.svg?branch=develop
 [build-status-url-develop]: https://travis-ci.com/SkycoinProject/skycoin
