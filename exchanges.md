@@ -1,6 +1,8 @@
 ![Skycoin](../../Images/blob/master/headers/skycoin.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**SKYCOIN**](./) » **EXCHANGES**
 
+![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/Skycoin/wiki/exchanges)
+
 # Centralized Exchanges
 
 |Name|SKY-Pairs|SCH-Pairs|
