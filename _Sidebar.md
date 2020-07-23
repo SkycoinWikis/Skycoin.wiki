@@ -6,7 +6,7 @@
 [![GitHub release][github-release-image]][github-release-url]\
 [![last-release-date][release-date-image]][releases-url]
 ***
-[**Changelog**](https://github.com/skycoin/skycoin/blob/develop/CHANGELOG.md)
+[**Changelog**](https://github.com/SkycoinProject/skycoin/blob/develop/CHANGELOG.md)
 ***
 **Skycoin**\
 [Obelisk (Consensus)](./obelisk)\
