@@ -23,10 +23,15 @@
 |:--|:--|:--|
 |[StealthEX](https://stealthex.io)|any|-|
 |[Swaplab](https://swaplab.cc)|any|-|
+|[SimpleSwap](https://simpleswap.io/)|any|-|
 |[Coinswitch](https://exchange.skycoin.com)|any|-|
+|[Coinsuper](https://www.coinsuper.com/)|any|-|
+|[InstaSwap](https://instaswap.io/)|any|-|
+|[SwapSpace](https://swapspace.co)|any|-|
 
 # Fiat
 
 |Name|SKY-Pairs|SCH-Pairs|
 |:--|:--|:--|
 |[www.skycoin.com](https://skycoin.com/buy-fiat)|USD,EUR|-|
+|[bitladon](https://www.bitladon.com/)|EUR|-|
