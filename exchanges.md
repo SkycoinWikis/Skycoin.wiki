@@ -12,6 +12,7 @@
 |[Bitbns](https://bitbns.com)|USDT,INR|-|
 |[LATOKEN](https://latoken.com)|BTC,ETH,USDT|-|
 |[FINEXBOX](http://www.finexbox.com)|BTC|-|
+|[ExMarkets](https://exmarkets.com/trade/sky-usdt)|USDT|-|
 
 # Decentralized Exchanges
 
