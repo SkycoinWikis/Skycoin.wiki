@@ -14,6 +14,7 @@
 |[FINEXBOX](http://www.finexbox.com)|BTC|-|
 |[ExMarkets](https://exmarkets.com/trade/sky-usdt)|USDT|-|
 |[HotBit](https://www.hotbit.io/exchange?symbol=SKY_USDT)|USDT|-|
+|[Resfinex](https://trade.resfinex.com/trade/SKY_USDT)|GRT,USDT|-|
 
 # Decentralized Exchanges
 
