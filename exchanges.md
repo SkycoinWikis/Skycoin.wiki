@@ -13,6 +13,7 @@
 |[LATOKEN](https://latoken.com)|BTC,ETH,USDT|-|
 |[FINEXBOX](http://www.finexbox.com)|BTC|-|
 |[ExMarkets](https://exmarkets.com/trade/sky-usdt)|USDT|-|
+|[HotBit](https://www.hotbit.io/exchange?symbol=SKY_USDT)|USDT|-|
 
 # Decentralized Exchanges
 
