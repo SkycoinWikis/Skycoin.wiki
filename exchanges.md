@@ -8,13 +8,14 @@
 |Name|SKY-Pairs|SCH-Pairs|
 |:--|:--|:--|
 |[Binance](https://binance.com)|BTC,BNB|-|
-|[LBank](http://www.lbank.io)|BTC,LBCN|-|
 |[Bitbns](https://bitbns.com)|USDT,INR|-|
-|[LATOKEN](https://latoken.com)|BTC,ETH,USDT|-|
-|[FINEXBOX](http://www.finexbox.com)|BTC|-|
 |[ExMarkets](https://exmarkets.com/trade/sky-usdt)|USDT|-|
+|[FINEXBOX](http://www.finexbox.com)|BTC|-|
 |[HotBit](https://www.hotbit.io/exchange?symbol=SKY_USDT)|USDT|-|
+|[LATOKEN](https://latoken.com)|BTC,ETH,USDT|-|
+|[LBank](http://www.lbank.io)|BTC,LBCN|-|
 |[Resfinex](https://trade.resfinex.com/trade/SKY_USDT)|GRT,USDT|-|
+|[WhiteBIT](https://whitebit.com/)|USDT|-|
 
 # Decentralized Exchanges
 
@@ -26,17 +27,19 @@
 
 |Name|SKY-Pairs|SCH-Pairs|
 |:--|:--|:--|
+|[Coinsuper](https://www.coinsuper.com/)|any|-|
+|[Coinswitch](https://exchange.skycoin.com)|any|-|
+|[Exolis](https://exolix.com/)|any|-|
+|[InstaSwap](https://instaswap.io/)|any|-|
+|[SimpleSwap](https://simpleswap.io/)|any|-|
 |[StealthEX](https://stealthex.io)|any|-|
 |[Swaplab](https://swaplab.cc)|any|-|
-|[SimpleSwap](https://simpleswap.io/)|any|-|
-|[Coinswitch](https://exchange.skycoin.com)|any|-|
-|[Coinsuper](https://www.coinsuper.com/)|any|-|
-|[InstaSwap](https://instaswap.io/)|any|-|
 |[SwapSpace](https://swapspace.co)|any|-|
 
 # Fiat
 
 |Name|SKY-Pairs|SCH-Pairs|
 |:--|:--|:--|
-|[www.skycoin.com](https://skycoin.com/buy-fiat)|USD,EUR|-|
 |[bitladon](https://www.bitladon.com/)|EUR|-|
+|[skycoin](https://skycoin.com/buy-fiat)|USD,EUR|-|
+
