@@ -9,11 +9,13 @@
 |:--|:--|:--|
 |[Binance](https://binance.com)|BTC,BNB|-|
 |[Bitbns](https://bitbns.com)|USDT,INR|-|
+|[Coinsbit](https://coinsbit.io/)|BTC,ETH,USD|-|
 |[ExMarkets](https://exmarkets.com/trade/sky-usdt)|USDT|-|
 |[FINEXBOX](http://www.finexbox.com)|BTC|-|
 |[HotBit](https://www.hotbit.io/exchange?symbol=SKY_USDT)|USDT|-|
 |[LATOKEN](https://latoken.com)|BTC,ETH,USDT|-|
 |[LBank](http://www.lbank.io)|BTC,LBCN|-|
+|[P2PB2B](https://p2pb2b.io/trade/SKY_USDT)|USDT|-|
 |[Resfinex](https://trade.resfinex.com/trade/SKY_USDT)|GRT,USDT|-|
 |[WhiteBIT](https://whitebit.com/)|USDT|-|
 
